@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS ANIMATION</title>
+    <style>
+        .container {
+            background-color: rgb(0, 210, 210);
+            height: 80vh;
+            width: 30vw;
+
+        }
+
+        .box {
+            width: 34px;
+            height: 45px;
+            /* background-color: rgb(255, 10, 10); */
+
+
+            /* animation-name: Frostanimation;
+            animation-duration: 2s;
+            animation-iteration-count: 4;
+            animation-timing-function: cubic-bezier(0.07, 0.6, 0.91, 0.08);
+            animation-delay: 1s;
+            animation-direction: reverse;
+            animation-play-state: paused; */
+
+            /* Short-End-- */
+
+            /* animation: name duration timing-function delay iteration-count direction fill-mode; */
+
+            animation: Frostanimation 3s cubic-bezier(0.07, 0.6, 0.91, 0.08) 3s 4 paused, Froster 2s ease-in-out 1s 4 paused alternate;
+        }
+
+        /* @keyframes identifier { } */
+
+        @keyframes Frostanimation {
+            from {
+                background-color: red;
+            }
+
+            to {
+                background-color: yellow;
+            }
+
+        }
+
+        @keyframes Froster {
+            0% {
+                transform: rotate(100deg);
+            }
+
+            20% {
+                transform: rotate(200deg);
+            }
+
+            50% {
+                transform: rotate(220deg);
+            }
+
+            80% {
+                transform: rotate(300deg);
+            }
+
+            100% {
+                transform: rotate(350deg);
+            }
+        }
+
+        .box:hover {
+            animation-play-state: running;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="container">
+        <div class="box">
+            Box
+        </div>
+    </div>
+</body>
+
+</html>
